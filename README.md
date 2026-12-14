@@ -1,3 +1,4 @@
+
 # Ex05 Image Carousel
 
 ## AIM
@@ -236,3 +237,6 @@ ReactDOM.createRoot(document.getElementById("root")).render(
 
 ## RESULT
 The program for creating Image Carousel using React is executed successfully.
+=======
+# image-carousel
+>>>>>>> 75563210699673db1bdde1cca7f3e8c1a9fc859f
